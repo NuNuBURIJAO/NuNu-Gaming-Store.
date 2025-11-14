@@ -1,0 +1,125 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nunu Gaming Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #141414;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #00aaff;
+    }
+    .section {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      border: 1px solid #333;
+    }
+    .card h2 {
+      color: #00aaff;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      margin-bottom: 15px;
+      background: #222;
+      color: white;
+    }
+    button {
+      padding: 12px 20px;
+      background: #00aaff;
+      color: #000;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+      background: #141414;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="YOUR_LOGO_URL_HERE" alt="Nunu Gaming Store Logo" style="width:180px; margin-bottom:10px; border-radius:10px;" />
+    <h1>Nunu Gaming Store</h1>
+  </header>
+
+  <div class="section">
+    <div class="card">
+      <h2>Available Recharges</h2>
+      <p>✔ BGMI UC <br>✔ MLBB Diamonds <br>✔ MLBB Weekly Pass</p>
+    </div>
+
+    <div class="card">
+      <h2>Place Your Order</h2>
+      <form>
+        <label>Game</label>
+        <select>
+          <option>BGMI UC</option>
+          <option>MLBB Diamonds</option>
+          <option>MLBB Weekly Pass</option>
+        </select>
+
+        <label>Game ID / UID</label>
+        <input type="text" placeholder="Enter your Game ID" />
+
+        <label>Amount / Recharge Type</label>
+        <input type="text" placeholder="Example: 60 UC, 86 Diamonds, Weekly Pass" />
+
+        <label>Payment Screenshot Link</label>
+        <input type="text" placeholder="Paste image link (Google Photos / Drive)" />
+
+        <label>Payment Method</label>
+        <select>
+          <option>UPI</option>
+          <option>PhonePe</option>
+          <option>Google Pay</option>
+        </select>
+
+        <button type="submit">Submit Order</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Contact & Payment</h2>
+      <p>UPI / PhonePe / Google Pay<br><br>
+         WhatsApp: <b>your-number-here</b></p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Nunu Gaming Store. All Rights Reserved.
+  </footer>
+</body>
+</html>
+
